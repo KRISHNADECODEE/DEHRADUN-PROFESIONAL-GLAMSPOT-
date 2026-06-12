@@ -73,7 +73,7 @@ export default function Hero({ onBookOpen }) {
                 hidden: { opacity: 0, y: 50 },
                 visible: { opacity: 1, y: 0, transition: { duration: 1, ease: [0.16, 1, 0.3, 1] } }
               }}
-              className="font-serif text-5xl md:text-7xl lg:text-8xl text-white font-bold leading-tight mb-6"
+              className="font-serif text-4xl sm:text-5xl md:text-7xl lg:text-8xl text-white font-bold leading-tight mb-6"
             >
               {slides[current].title}
             </motion.h1>

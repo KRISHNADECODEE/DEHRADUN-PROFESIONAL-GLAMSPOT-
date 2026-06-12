@@ -82,21 +82,21 @@ export default function BookingModal({ isOpen, onClose, selectedService }) {
             </button>
 
             {isSuccess ? (
-              <div className="p-12 text-center relative z-10 flex flex-col items-center justify-center min-h-[400px]">
+              <div className="p-8 text-center relative z-10 flex flex-col items-center justify-center min-h-[350px]">
                 <motion.div
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
                   transition={{ type: "spring", stiffness: 200, delay: 0.1 }}
                 >
-                  <CheckCircle className="w-20 h-20 text-[#c9a050] mb-6" />
+                  <CheckCircle className="w-16 h-16 text-[#c9a050] mb-4" />
                 </motion.div>
-                <h3 className="font-serif text-3xl text-black mb-3">Request Received!</h3>
-                <p className="font-sans text-gray-500">We will call you shortly to confirm your luxury appointment.</p>
+                <h3 className="font-serif text-2xl md:text-3xl text-black mb-2">Request Received!</h3>
+                <p className="font-sans text-sm text-gray-500">We will call you shortly to confirm your luxury appointment.</p>
               </div>
             ) : (
-              <div className="p-8 md:p-10 relative z-10">
-                <div className="mb-8">
-                  <h2 className="font-serif text-4xl text-black font-normal mb-2">
+              <div className="p-6 md:p-10 relative z-10">
+                <div className="mb-6 md:mb-8">
+                  <h2 className="font-serif text-3xl md:text-4xl text-black font-normal mb-2">
                     Book <span className="text-[#c9a050] italic">Appointment</span>
                   </h2>
                   <p className="font-sans text-sm text-gray-500">

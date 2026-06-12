@@ -26,7 +26,7 @@ export default function About() {
   };
 
   return (
-    <section id="about" className="py-24 md:py-32 bg-white text-black relative overflow-hidden">
+    <section id="about" className="py-16 md:py-32 bg-white text-black relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
           
